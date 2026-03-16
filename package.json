@@ -1,0 +1,22 @@
+{
+  "name": "onchain-portfolio-tracker",
+  "version": "0.1.0",
+  "private": false,
+  "description": "On-Chain Portfolio Tracker – Node/TypeScript API that aggregates wallet balances; minimal backend-first project.",
+  "scripts": {
+    "dev": "ts-node-dev --respawn --transpile-only src/server.ts",
+    "start": "node dist/server.js",
+    "build": "tsc"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.7.0",
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.9.0",
+    "@types/cors": "^2.8.17"
+  }
+}
